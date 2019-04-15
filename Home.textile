@@ -1,0 +1,6 @@
+                                        Bem vindo a Wiki sobre o ESP-01 utilizando Arduino!
+
+--> Nessa wiki será abordado alguns tópicos como:
+-Características sobre o hardware do ESP-01, 
+-Como instalar e configurar a IDE da plataforma Arduino para programar o ESP 
+-Dois modos de como gravar códigos no ESP, utilizando o blink como exemplo.  
