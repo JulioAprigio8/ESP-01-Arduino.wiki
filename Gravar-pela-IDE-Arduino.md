@@ -1,1 +1,0 @@
-Como compilar e gravar códigos utilizando a IDE do Arduino
