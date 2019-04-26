@@ -1,10 +1,8 @@
                                        <h1>Bem vindo a Wiki sobre o ESP-01 utilizando Arduino!</h1>
 
  <h3>Serão abordados os seguintes tópicos:</h3> 
-1. Como instalar e configurar a IDE da plataforma Arduino para programar o ESP; 
-2. Dois tipos de gravadores para o ESP;
-3. Datasheets e esquemáticos de pinout 
-4. Como configurar o MicroPython no IDE Arduino
+1. Dois tipos de gravadores para o ESP;
+2. Datasheets e esquemáticos de pinout 
 
 Referencias de pesquisa para a montagem dessa Wiki:
 
